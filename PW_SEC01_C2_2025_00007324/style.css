@@ -1,54 +1,71 @@
 body {
-    background-color: #e3dbf1;;
+  background-color: #e3dbf1;
 }
 header {
-    text-align: center;
-    border-radius: 20px;
-    background-color: #D0B3F0;
+  text-align: center;
+  border-radius: 20px;
+  background-color: #d0b3f0;
 }
-header h1{
-    margin: 10px;
+header h1 {
+  margin: 10px;
 }
-p{
-    font-size:15px;   
+p {
+  font-family: "Times New Roman";
+  font-size: 15px;
 }
-content{
-    display:flex; 
-    flex-direction: row-reverse;
-    justify-content:center;
-    gap:15px;
+hr {
+  border: solid;
+  background-color: black;
 }
-.content #paragraph{
-    display:flex;
-    gap:15px;
-    flex-direction: row;
+content {
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: center;
+  gap: 15px;
+}
+.content #paragraph {
+  display: flex;
+  gap: 15px;
+  flex-direction: row;
 }
 
-.buttons{
-    border:solid;
-    border-radius: 10PX;
-    background-color: #D0B3F0;
-    display:flex;
-    justify-content: center;
+.buttons {
+  border: solid;
+  border-radius: 10px;
+  background-color: #d0b3f0;
+  display: flex;
+  justify-content: center;
 }
 
 button {
-    border:solid;    
-    border-radius: 20px;
-    height: 35PX;
-    margin:15px;
+  border: solid;
+  border-radius: 20px;
+  height: 35px;
+  margin: 15px;
+}
+button:hover {
+  background-color: #9371c0;
+  color: white;
+  border-color: black;
 }
 aside h3 {
-    text-align: center;
+  text-align: center;
 }
 ul {
-    margin:15px;
-    font-size: 15px;
+  margin: 15px;
+  font-size: 15px;
 }
 aside {
-    border:solid;
-    border-radius: 15px;;
-    margin-top: 10px;
-    margin-right: 25px;
-    background-color: #D0B3F0;
+  border: solid;
+  border-radius: 15px;
+  margin-top: 10px;
+  margin-right: 25px;
+  background-color: #d0b3f0;
+}
+aside #img {
+  height: 400px;
+  margin: 7px;
+}
+img {
+  border-radius: 20px;
 }

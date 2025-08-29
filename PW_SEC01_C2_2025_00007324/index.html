@@ -5,10 +5,12 @@
     <meta name="autor" content="Ana Stephanie Salguero" />
     <meta
       name="Descripcion"
-      content="Esta pagina contiene la descripcion de un libro"/>
+      content="Esta pagina contiene la descripcion de un libro"
+    />
     <meta
       name="keywords"
-      content="HTML6,Informacion de libro HTML&CSS: Curso practico avanzado "/>
+      content="HTML6,Informacion de libro HTML&CSS: Curso practico avanzado "
+    />
     <title>HTML & CSS: Curso práctico avanzado</title>
     <link rel="stylesheet" href="style.css" />
   </head>
@@ -16,40 +18,39 @@
     <header>
       <h1 id="Titulo">HTML & CSS: Curso práctico avanzado</h1>
     </header>
-        <div class="buttons">
-            <button onclick="cambioOrden()">Ordenar columnas</button>
-            <button>Cambio de color</button>
-            <button onclick="cambioTitulo()">Cambio de titulo</button>
-            <button onclick="">Agregar imagen</button>
-        </div>
-      
+    <div class="buttons">
+      <button onclick="cambioOrden()">Ordenar columnas</button>
+      <button onclick="cambioDescripcion()">Cambio en descripción</button>
+      <button onclick="cambioTitulo()">Cambio de titulo</button>
+      <button onclick="cambioImagen()">Cambio imagen</button>
+    </div>
     <content>
       <section>
         <article class="Description">
-          <h3>Descripcion del libro</h3>
-          <p>
+          <h3 id="tittleDescription">Descripcion del libro</h3>
+          <p class="paragraphDescrip">
             Aunque los inicios de internet se remontan a los años sesenta. no ha
-            sido hasta los años noventa cuando,<br>
+            sido hasta los años noventa cuando,<br />
             gracias a la Web, se ha extendido su uso por todo el mundo. En pocos
-            años, la Web ha evolucionado <br>
+            años, la Web ha evolucionado <br />
             enormemente: se ha pasado de páginas sencillas, con pocas imágenes y
-            contenidos estáticos que eran <br>
+            contenidos estáticos que eran <br />
             visitadas por unos pocos usuarios a páginas complejas, con
-            contenidos dinámicos que provienen de bases de <br>
+            contenidos dinámicos que provienen de bases de <br />
             datos y que son visitadas por miles de usuarios al mismo tiempo.
           </p>
-          <p>
+          <p class="paragraphDescrip">
             Todas las páginas están internamente construidas con la misma
-            tecnología, con el Lenguaje de marcas de<br>
+            tecnología, con el Lenguaje de marcas de<br />
             hipertexto (Hypertext Markup Language, HTML) y con las Hojas de
-            estilo en cascada (Cascading Style<br>
+            estilo en cascada (Cascading Style<br />
             Sheets, CSS).
           </p>
-          <p>
+          <p class="paragraphDescrip">
             Este libro es adecuado para cualquiera que tenga interés en aprender
-            a desarrollar sus propias páginas web.<br>
+            a desarrollar sus propias páginas web.<br />
             No son necesarios conocimientos previos para aprender con este
-            libro, lo único que es necesario es saber <br>
+            libro, lo único que es necesario es saber <br />
             utilizar un ordenador y saber navegar por la Web.
           </p>
         </article>
@@ -61,50 +62,50 @@
           </p>
           <div id="paragraph">
             <div>
-            <p>
-              En la primera parte del libro se <br>
-              trabajan conceptos generales que <br>
-              son necesarios para poder <br>
-              desarrollar páginas web; se explican <br>
-              conceptos de estructura física y <br>
-              estructura lógica (o estructura de <br>
-              navegación) de un sitio web. Se <br>
-              detalla cómo influye la estructura <br>
-              física en las URL o direcciones que <br>
-              se emplean a la hora de crear los <br>
-              enlaces de un sitio web. Pasando <br>
-              por el concepto de “estándar web”,<br>
-              un término general que se emplea <br>
-              para referirse a los estándares que <br>
-              definen su funcionamiento como <br>
-              HTML y CSS, empleados para el <br>
-              desarrollo de las páginas web en el <br>
-              lado del cliente.
-            </p>
+              <p>
+                En la primera parte del libro se <br />
+                trabajan conceptos generales que <br />
+                son necesarios para poder <br />
+                desarrollar páginas web; se explican <br />
+                conceptos de estructura física y <br />
+                estructura lógica (o estructura de <br />
+                navegación) de un sitio web. Se <br />
+                detalla cómo influye la estructura <br />
+                física en las URL o direcciones que <br />
+                se emplean a la hora de crear los <br />
+                enlaces de un sitio web. Pasando <br />
+                por el concepto de “estándar web”,<br />
+                un término general que se emplea <br />
+                para referirse a los estándares que <br />
+                definen su funcionamiento como <br />
+                HTML y CSS, empleados para el <br />
+                desarrollo de las páginas web en el <br />
+                lado del cliente.
+              </p>
             </div>
             <div>
-            <p>
-              En la segunda parte se trabaja <br>
-              HTML. Partiendo de la estructura <br>
-              básica de una página web, se <br>
-              explican las etiquetas de HTML que <br>
-              se utilizan para definir el texto, los <br>
-              enlaces, las listas, las tablas, los <br>
-              formularios y los elementos <br>
-              multimedia.
-            </p>
-            <p>
-              En la tercera y última parte se <br>
-              explica CSS, el lenguaje que se <br>
-              emplea para definir el formato y la <br>
-              presentación de una página web. Se <br>
-              explica cómo utilizar el color, cómo <br>
-              definir la presentación del texto, de <br>
-              las tablas y de los formularios; <br>
-              cómo realizar transformaciones y <br>
-              transiciones con el fin de diseñar <br>
-              una página web.
-            </p>
+              <p>
+                En la segunda parte se trabaja <br />
+                HTML. Partiendo de la estructura <br />
+                básica de una página web, se <br />
+                explican las etiquetas de HTML que <br />
+                se utilizan para definir el texto, los <br />
+                enlaces, las listas, las tablas, los <br />
+                formularios y los elementos <br />
+                multimedia.
+              </p>
+              <p>
+                En la tercera y última parte se <br />
+                explica CSS, el lenguaje que se <br />
+                emplea para definir el formato y la <br />
+                presentación de una página web. Se <br />
+                explica cómo utilizar el color, cómo <br />
+                definir la presentación del texto, de <br />
+                las tablas y de los formularios; <br />
+                cómo realizar transformaciones y <br />
+                transiciones con el fin de diseñar <br />
+                una página web.
+              </p>
             </div>
           </div>
         </article>
@@ -112,12 +113,15 @@
       <aside>
         <h3>Datos del libro</h3>
         <ul>
-          <li>Titulo: HTML & CSS: Curso <br>practico avanzado</li>
+          <li>Titulo: HTML & CSS: Curso <br />practico avanzado</li>
           <li>Autor: Sergio Luján Mora</li>
           <li>Editorial: Publicaciones Altaria</li>
           <li>Año de publicacion: 2015</li>
           <li>ISBN: 978-84-944049-4-8</li>
         </ul>
+        <hr />
+        <h3>Imagen ilustrativa</h3>
+        <img id="img" src="/Imagenes/Libro1.jpg" />
       </aside>
     </content>
     <script src="script.js"></script>
