@@ -1,0 +1,54 @@
+body {
+    background-color: #e3dbf1;;
+}
+header {
+    text-align: center;
+    border-radius: 20px;
+    background-color: #D0B3F0;
+}
+header h1{
+    margin: 10px;
+}
+p{
+    font-size:15px;   
+}
+content{
+    display:flex; 
+    flex-direction: row-reverse;
+    justify-content:center;
+    gap:15px;
+}
+.content #paragraph{
+    display:flex;
+    gap:15px;
+    flex-direction: row;
+}
+
+.buttons{
+    border:solid;
+    border-radius: 10PX;
+    background-color: #D0B3F0;
+    display:flex;
+    justify-content: center;
+}
+
+button {
+    border:solid;    
+    border-radius: 20px;
+    height: 35PX;
+    margin:15px;
+}
+aside h3 {
+    text-align: center;
+}
+ul {
+    margin:15px;
+    font-size: 15px;
+}
+aside {
+    border:solid;
+    border-radius: 15px;;
+    margin-top: 10px;
+    margin-right: 25px;
+    background-color: #D0B3F0;
+}
